@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/impostor-game/static/css/main.fcb6df47.css",
+    "main.js": "/impostor-game/static/js/main.bd4c4b65.js",
+    "index.html": "/impostor-game/index.html",
+    "main.fcb6df47.css.map": "/impostor-game/static/css/main.fcb6df47.css.map",
+    "main.bd4c4b65.js.map": "/impostor-game/static/js/main.bd4c4b65.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fcb6df47.css",
+    "static/js/main.bd4c4b65.js"
+  ]
+}
